@@ -17,6 +17,9 @@ Values are approximate, read from the plots.
 
 Kf > 1 and B1f > 0 over 20-50 GHz.
 
+## Circuit schematic
+
+![Circuit schematic](schematic.png)
 ![S11](results/s11.png)
 ![S21](results/s21.png)
 ![S22](results/s22.png)
